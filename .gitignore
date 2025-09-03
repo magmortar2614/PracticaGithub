@@ -1,0 +1,12 @@
+﻿# Archivos de Visual Studio que NO se deben subir
+.vs/
+bin/
+obj/
+
+# Archivos temporales y de usuario
+*.user
+*.suo
+*.cache
+*.log
+*.vsidx
+
